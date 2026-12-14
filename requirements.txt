@@ -1,0 +1,17 @@
+# Main analysis environment. Choose torch and torchvision builds for the same CUDA runtime.
+numpy
+scipy
+pandas>=2,<3
+scikit-learn
+matplotlib
+nibabel
+nilearn
+neuromaps
+h5py
+Pillow
+tqdm
+requests
+openpyxl
+torch
+torchvision
+open_clip_torch
